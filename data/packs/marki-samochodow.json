@@ -318,6 +318,22 @@
       "a": "Rolls-Royce",
       "img": "assets/packs/marki-samochodow/rolls-royce-phantom.jpg",
       "q": "Jaka to marka samochodu?"
+    },
+    {
+      "a": "Geely",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/2018_Geely_Binyue.jpg/960px-2018_Geely_Binyue.jpg"
+    },
+    {
+      "a": "Chery",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Chery_Tiggo_8_Plus_018_%28cropped%29.jpg/960px-Chery_Tiggo_8_Plus_018_%28cropped%29.jpg"
+    },
+    {
+      "a": "Haval",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/2020_Great_Wall_Haval_Jolion_%28front%29.jpg/960px-2020_Great_Wall_Haval_Jolion_%28front%29.jpg"
+    },
+    {
+      "a": "Changan",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Changan_CS75_Plus_IV_005.jpg/960px-Changan_CS75_Plus_IV_005.jpg"
     }
   ],
   "name": "Marki samochodów",
