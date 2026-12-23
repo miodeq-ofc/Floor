@@ -412,12 +412,16 @@ export function resetSeen(packId) {
 
 export function makeQueue(pack, used = null) {
   const seen = new Set([...seenSet(pack.id)].map(answerKey));
-  const isUsed = (q) => seen.has(answerKey(q.a)) || (used && used.has(pack.id + '|' + answerKey(q.a)));
+  // `used` jest wspólne dla całej gry. Kluczem jest sama odpowiedź, bez id
+  // paczki — dzięki temu „Pepsi” z logotypów nie powtórzy się w napojach,
+  // a „Mini” jako marka nie powtórzy się jako model samochodu.
+  const usedKey = (q) => answerKey(q.a);
+  const isUsed = (q) => seen.has(usedKey(q)) || (used && (used.has(usedKey(q)) || used.has(pack.id + '|' + usedKey(q))));
   let fresh = pack.items.filter((q) => !isUsed(q));
-  // Jeśli localStorage pamięta poprzednią grę, nie resetuj całej puli w środku
-  // bieżącej rozgrywki — najpierw wykorzystaj pytania nieużyte w tej grze.
-  if (!fresh.length) fresh = pack.items.filter((q) => !used || !used.has(pack.id + '|' + answerKey(q.a)));
-  if (!fresh.length) fresh = [...pack.items];
+  // Jeśli localStorage pamięta poprzednie gry, w bieżącej grze nadal nie
+  // powtarzamy odpowiedzi. Gdy pula w tej grze się wyczerpie, zwracamy pustą
+  // kolejkę — host kończy wtedy pojedynek zamiast pokazywać to samo pytanie.
+  if (!fresh.length) fresh = pack.items.filter((q) => !used || (!used.has(usedKey(q)) && !used.has(pack.id + '|' + usedKey(q))));
   const queue = shuffle(fresh);
   // Nie zaczynaj kolejnego pojedynku od tej samej odpowiedzi, która była
   // pierwsza ostatnio. Sama losowa kolejność potrafiła kilka razy pod rząd

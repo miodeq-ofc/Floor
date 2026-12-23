@@ -11,10 +11,6 @@
       "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Burger_King_2020.svg/1920px-Burger_King_2020.svg.png?utm_source=pl.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
-      "a": "Pepsi",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Pepsi_2023.svg/1920px-Pepsi_2023.svg.png?utm_source=pl.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-    },
-    {
       "a": "Pizza Hut",
       "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Pizza_Hut_2025.svg/1920px-Pizza_Hut_2025.svg.png?utm_source=pl.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
@@ -55,10 +51,6 @@
       "img": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Tacobellsunnyvale.jpg?utm_source=pl.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
     },
     {
-      "a": "7 Up",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/7_Up_Logo_Pepsi.svg/1920px-7_Up_Logo_Pepsi.svg.png?utm_source=pl.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-    },
-    {
       "a": "SM Entertainment",
       "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/SM_Entertainment_Logo.svg/1920px-SM_Entertainment_Logo.svg.png?utm_source=pl.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
@@ -85,10 +77,6 @@
     {
       "a": "Pringles",
       "img": "https://upload.wikimedia.org/wikipedia/commons/8/89/Pringles_chips.JPG?utm_source=pl.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
-    },
-    {
-      "a": "Schweppes",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/0/09/Schweppes_Logo_2016.png?utm_source=pl.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
     },
     {
       "a": "Ray-Ban",
@@ -169,6 +157,174 @@
     {
       "a": "vaseline",
       "img": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Vaseline_new_logo.png"
+    },
+    {
+      "a": "Nike",
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo%20NIKE.svg?width=600"
+    },
+    {
+      "a": "Adidas",
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Adidas%202022%20logo.svg?width=600"
+    },
+    {
+      "a": "Apple",
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Apple%20logo%20black.svg?width=600"
+    },
+    {
+      "a": "Samsung",
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Samsung%20wordmark.svg?width=600"
+    },
+    {
+      "a": "Sony",
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Sony%20Group%20logo.svg?width=600"
+    },
+    {
+      "a": "Google",
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Google%202026%20logo.svg?width=600"
+    },
+    {
+      "a": "Spotify",
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Spotify%20logo%20with%20text.svg?width=600"
+    },
+    {
+      "a": "Amazon",
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Amazon%20logo.svg?width=600"
+    },
+    {
+      "a": "McDonald's",
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/McDonald's%20with%20slogan%202020.svg?width=600"
+    },
+    {
+      "a": "KFC",
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Kfc%20textlogo.svg?width=600"
+    },
+    {
+      "a": "Subway",
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Subway%202016%20logo.svg?width=600"
+    },
+    {
+      "a": "Starbucks",
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Starbucks%20coffee%20wordmark.png?width=600"
+    },
+    {
+      "a": "Red Bull",
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo%20of%20Red%20bull.svg?width=600"
+    },
+    {
+      "a": "Shell",
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Shell%20wordmark%202019.svg?width=600"
+    },
+    {
+      "a": "BP",
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Bp%20textlogo.svg?width=600"
+    },
+    {
+      "a": "Siemens",
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Siemens%20AG%20logo.svg?width=600"
+    },
+    {
+      "a": "Philips",
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Philips%20shield%20(2013).svg?width=600"
+    },
+    {
+      "a": "AMD",
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/AMD%20Logo.svg?width=600"
+    },
+    {
+      "a": "Nvidia",
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/NVIDIA%20logo.svg?width=600"
+    },
+    {
+      "a": "Dell",
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Dell%20logo%202016.svg?width=600"
+    },
+    {
+      "a": "HP",
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/HP%20logo%202012.svg?width=600"
+    },
+    {
+      "a": "Canon",
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Canon%20wordmark.svg?width=600"
+    },
+    {
+      "a": "Nikon",
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Nikon%20Logo.svg?width=600"
+    },
+    {
+      "a": "FedEx",
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/FedEx%20Corporation%20-%202016%20Logo.svg?width=600"
+    },
+    {
+      "a": "DHL",
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/DHL%20Logo.svg?width=600"
+    },
+    {
+      "a": "UPS",
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/United%20Parcel%20Service%20logo%202014.svg?width=600"
+    },
+    {
+      "a": "Mastercard",
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Mastercard%202019%20logo.svg?width=600"
+    },
+    {
+      "a": "PayPal",
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Paypal.svg?width=600"
+    },
+    {
+      "a": "Airbnb",
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Airbnb%20Logo%20B%C3%A9lo.svg?width=600"
+    },
+    {
+      "a": "Uber",
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Uber%20logo%202018.svg?width=600"
+    },
+    {
+      "a": "Booking.com",
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Booking.com%20Logo.svg?width=600"
+    },
+    {
+      "a": "Orlen",
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Orlen%20wordmark%20logo.svg?width=600"
+    },
+    {
+      "a": "Biedronka",
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/2016%20Logo%20Biedronki.jpg?width=600"
+    },
+    {
+      "a": "Zara",
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Zara%20Logo.svg?width=600"
+    },
+    {
+      "a": "Gucci",
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Gucci%20logo.svg?width=600"
+    },
+    {
+      "a": "Chanel",
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Chanel%20logo.svg?width=600"
+    },
+    {
+      "a": "Rolex",
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo%20da%20Rolex.png?width=600"
+    },
+    {
+      "a": "Louis Vuitton",
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Louis%20Vuitton%20logo%20and%20wordmark.svg?width=600"
+    },
+    {
+      "a": "Puma",
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Puma-logo-(text).svg?width=600"
+    },
+    {
+      "a": "Microsoft",
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Microsoft%20logo%20(1980).svg?width=600"
+    },
+    {
+      "a": "Intel",
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Intel%20logo%20(1968-2006).svg?width=600"
+    },
+    {
+      "a": "Visa",
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Visa%20Inc.%20logo%20(1992%E2%80%931999).svg?width=600"
     }
   ]
 }

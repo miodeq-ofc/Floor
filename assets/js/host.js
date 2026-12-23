@@ -709,11 +709,12 @@ async function startDuel(sourceTile, targetTile) {
   const defender = H.players.find((p) => p.id === targetTile.owner);
   if (!challenger || !defender) return;
 
-  // Odliczanie zaczyna się od razu po wybraniu pola. Wczytywanie paczki
-  // może jeszcze chwilę trwać, ale gracze nie patrzą wtedy na sam napis
-  // „Przygotowuję pytanie…” — widzą już pojedynek i 3-2-1.
-  H.phase = 'duelIntro';
-  H.introUntil = Date.now() + 3000;
+  // Najpierw wczytujemy pytania i WSZYSTKIE zdjęcia z kolejki pojedynku.
+  // Odliczanie startuje dopiero wtedy, gdy są już gotowe — także na wolnym
+  // internecie i przy 60+ zdjęciach. Gracze widzą w tym czasie ekran
+  // „Przygotowuję pytanie…”.
+  H.phase = 'duelLoading';
+  H.introUntil = 0;
   H.targets = [];
   H.duel = {
     tileKey: keyOf(targetTile),
@@ -739,9 +740,6 @@ async function startDuel(sourceTile, targetTile) {
   };
   renderAll();
   sendState();
-  setTimeout(() => {
-    if (token === H.token && H.phase === 'duelIntro') beginDuel();
-  }, 3000);
 
   try {
     const pack = await loadPack(sourceTile.cat);
@@ -749,20 +747,24 @@ async function startDuel(sourceTile, targetTile) {
     H.duel.pack = pack;
     const next = makeQueue(pack, H.used);
     if (token !== H.token) return;
+    if (!next.queue.length) throw new Error('Brak nowych pytań w tej kategorii — wszystkie odpowiedzi były już w tej grze.');
     H.duel.queue = next.queue;
     H.duel.queuePos = 0;
-    // Wczytujemy zdjęcia całej kolejki pojedynku w tle. Odliczanie już
-    // trwa, więc nie blokujemy nim ekranu graczy.
-    preloadImages(next.queue.map((item) => item.img), {
-      limit: Math.min(80, next.queue.length),
-      concurrency: 3,
-      delay: 70,
+    // Bez limitu 80: ładujemy całą kolejkę, która może pojawić się w tym
+    // pojedynku. Odliczanie 3-2-1 jest dopiero po zakończeniu preloadu.
+    await preloadImages(next.queue.map((item) => item.img), {
+      limit: next.queue.length,
+      concurrency: 4,
+      delay: 0,
     });
+    if (token !== H.token || H.phase !== 'duelLoading') return;
+    H.phase = 'duelIntro';
+    H.introUntil = Date.now() + 3000;
     renderAll();
     sendState();
-    // Jeżeli wczytywanie trwało dłużej niż 3 sekundy, startujemy od razu;
-    // w przeciwnym razie zrobi to wcześniej ustawiony timer odliczania.
-    if (H.phase === 'duelIntro' && Date.now() >= H.introUntil) beginDuel();
+    setTimeout(() => {
+      if (token === H.token && H.phase === 'duelIntro') beginDuel();
+    }, 3000);
   } catch (error) {
     if (token !== H.token) return;
     H.phase = 'board';
@@ -797,6 +799,24 @@ async function advanceQuestion() {
   // oczekiwanie na zdjęcie.
   if (H.duel.queuePos >= H.duel.queue.length) {
     const next = makeQueue(H.duel.pack, H.used);
+    // Nowa kolejka też musi być gotowa przed pokazaniem pytania.
+    if (!next.queue.length) {
+      toast('W tej kategorii skończyły się nowe pytania w tej grze.', true);
+      H.duel = null;
+      H.phase = 'board';
+      H.targets = [];
+      H.sourceKey = null;
+      H.overlayKey = '';
+      renderAll();
+      sendState();
+      return;
+    }
+    await preloadImages(next.queue.map((item) => item.img), {
+      limit: next.queue.length,
+      concurrency: 4,
+      delay: 0,
+    });
+    if (!H.duel) return;
     H.duel.queue = next.queue;
     H.duel.queuePos = 0;
   }
@@ -805,7 +825,10 @@ async function advanceQuestion() {
   H.duel.q = q;
   if (!q) return;
   H.duel.qNumber += 1;
-  H.used.add(pack.id + '|' + answerKey(q.a));
+  // Blokada obejmuje całą grę i wszystkie kategorie, nie tylko bieżący pojedynek.
+  const key = answerKey(q.a);
+  H.used.add(key);
+  H.used.add(pack.id + '|' + key);
   markSeen(pack.id, q.a);
   preloadImages([q.img, H.duel.queue[H.duel.queuePos]?.img].filter(Boolean));
 }
