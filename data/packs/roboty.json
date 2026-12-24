@@ -7,10 +7,6 @@
   "source": "Kategoria:Roboty",
   "items": [
     {
-      "a": "Android",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/5/58/Android.jpg"
-    },
-    {
       "a": "European Robotic Arm",
       "img": "https://upload.wikimedia.org/wikipedia/commons/4/4d/MLM_-_ISS_module.jpg"
     },
@@ -59,10 +55,6 @@
       "img": "https://upload.wikimedia.org/wikipedia/commons/3/36/STS-116_Payload_Crop_%28NASA_S116-E-05364%29.jpg"
     },
     {
-      "a": "Robot równoległy",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Hexapod0a.png"
-    },
-    {
       "a": "AERCam Sprint",
       "img": "https://upload.wikimedia.org/wikipedia/commons/8/87/AERCam_Sprint_image_rotated_and_cropped.jpg"
     },
@@ -75,16 +67,12 @@
       "img": "https://upload.wikimedia.org/wikipedia/commons/6/65/Hands-free_Driving.jpg"
     },
     {
-      "a": "Fran Pepper",
+      "a": "Pepper",
       "img": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Humanoid_Robot_%282%29_ITB_2017.JPG"
     },
     {
       "a": "Sophia",
       "img": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Sophia_at_the_AI_for_Good_Global_Summit_2018_%2827254369347%29_%28cropped%29.jpg"
-    },
-    {
-      "a": "Cymbalistka",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Female_Dulcimer_player-CnAM.jpg"
     },
     {
       "a": "Wózek samojezdny AGV",

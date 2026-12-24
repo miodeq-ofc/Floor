@@ -7,10 +7,6 @@
   "source": "Kategoria:Pociągi",
   "items": [
     {
-      "a": "Orient Express",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Aff_ciwl_orient_express4_jw.jpg"
-    },
-    {
       "a": "Blues Express",
       "img": "https://upload.wikimedia.org/wikipedia/commons/0/03/Blues_Express_%282007%29.jpg"
     },
@@ -51,10 +47,6 @@
       "img": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Ankunft_PKP_Intercity_aus_Warschau_in_Berlin.jpg"
     },
     {
-      "a": "Paderewski",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Pociagi_panc_1939.png"
-    },
-    {
       "a": "Groźny",
       "img": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Pociag_pancerny_Grozny_podczas_uroczystosci_swiat_dywizjonowych_2_VI_1936_r.JPG"
     },
@@ -83,10 +75,6 @@
       "img": "https://upload.wikimedia.org/wikipedia/commons/3/39/DB_218_264-0_%2B_TEE_66.jpg"
     },
     {
-      "a": "Pendolino",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/9/93/Spiez_-_Hondrichtunnel_2_BLS_%2829172613646%29.jpg"
-    },
-    {
       "a": "TGV",
       "img": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Deux_TGV_%C3%A0_Paris-Lyon.jpg"
     },
@@ -103,10 +91,6 @@
       "img": "https://upload.wikimedia.org/wikipedia/commons/0/03/Gare_du_Nord_gCRW_1403.jpg"
     },
     {
-      "a": "Flirt",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Das_werdenSie_ja_nachher_schon_sehen.jpg"
-    },
-    {
       "a": "EN57",
       "img": "https://upload.wikimedia.org/wikipedia/commons/d/da/EN57-1797_i_EN57-2041_na_stacji_Stalowa_Wola_Rozwad%C3%B3w.jpg"
     },
@@ -117,10 +101,6 @@
     {
       "a": "ET22",
       "img": "https://upload.wikimedia.org/wikipedia/commons/b/b1/05.05.2018._ET22-016._Lokomotywownia_Zaj%C4%85czkowo_Tczewskie.jpg"
-    },
-    {
-      "a": "Ty2",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/4/49/Ty42-24_w_Pyskowicach.jpg"
     },
     {
       "a": "Pt47",

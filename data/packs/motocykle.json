@@ -7,16 +7,8 @@
   "source": "Kategoria:Motocykle",
   "items": [
     {
-      "a": "Trajka",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/0/00/Ups_Elektro-Lastenfahrrad_in_Oldenburg_%28Oldb%29.jpg"
-    },
-    {
       "a": "Cruiser",
       "img": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Yamaha_XV1600.JPG"
-    },
-    {
-      "a": "Gmol",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/8/88/Moto_Guzzi_Ambassador_with_sidecar_and_crash_bars.jpg"
     },
     {
       "a": "Enduro",
@@ -51,10 +43,6 @@
       "img": "https://upload.wikimedia.org/wikipedia/commons/d/d5/BMW_R1100GS.jpg"
     },
     {
-      "a": "Handbary",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Handbars-01.jpg"
-    },
-    {
       "a": "Naked bike",
       "img": "https://upload.wikimedia.org/wikipedia/commons/4/49/Honda_CB600F_Hornet_1998_PC34.jpg"
     },
@@ -83,20 +71,8 @@
       "img": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Minibike_2.jpg"
     },
     {
-      "a": "Japoński motocykl klasyczny",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Honda_CB750four_blue.jpg"
-    },
-    {
       "a": "Motocykl policyjny",
       "img": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Police_Motorcycle_motion_blur_in_Manhattan_NYC.jpg"
-    },
-    {
-      "a": "Stoppie",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/6/64/Stoppie_180.jpg"
-    },
-    {
-      "a": "Widelec teleskopowy",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/c/cc/2_red_bikes.jpg"
     }
   ]
 }
