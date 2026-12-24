@@ -19,15 +19,7 @@
       "img": "https://upload.wikimedia.org/wikipedia/commons/9/94/Casio_G-SHOCK_MR-G_The_G_MRG-7100BJ-1AJF02s5.jpg"
     },
     {
-      "a": "Zegarek elektroniczny",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/6/66/Casio_f91w_digital_watch.png"
-    },
-    {
-      "a": "Zegarek elektromechaniczny",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/9/94/Zegarek_elektromechaniczny.jpg"
-    },
-    {
-      "a": "Smartwatch",
+      "a": "Samsung Galaxy Watch",
       "img": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Smartwatches.jpg"
     },
     {
@@ -55,27 +47,15 @@
       "img": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Vostok24hourwatch.jpg"
     },
     {
-      "a": "Patek Philippe",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/4/4f/HK_%E5%B0%96%E6%B2%99%E5%92%80%E6%9D%B1_TST_East_%E9%BA%BC%E5%9C%B0%E9%81%93_69_Mody_Road_Royal_Garden_Hotel_shop_night_November_2022_Px3.jpg"
-    },
-    {
       "a": "Rakieta",
       "img": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Petrodvorets_Classic_1985.jpg"
-    },
-    {
-      "a": "Zegar",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/2/29/2014_K%C5%82odzko%2C_ratusz_11.JPG"
     },
     {
       "a": "Poljot",
       "img": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Poljot_resized.jpg"
     },
     {
-      "a": "Seiko",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Ginza-WAKO_at_night.jpg"
-    },
-    {
-      "a": "Zegar kwarcowy",
+      "a": "Lorus",
       "img": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Lorus1_037_wikipedia.jpg"
     },
     {
@@ -83,20 +63,8 @@
       "img": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Pobeda_watches_before_and_after_the_fall_of_Soviet_Union.jpg"
     },
     {
-      "a": "Tourbillon",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Tourbillon-Werk.jpg"
-    },
-    {
-      "a": "Zegar mechaniczny",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/5/50/Naturejournal36londuoft_0523.jpg"
-    },
-    {
       "a": "Pebble",
       "img": "https://upload.wikimedia.org/wikipedia/commons/1/15/Pebble_watch_email_1.png"
-    },
-    {
-      "a": "Lorus",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/2/27/Ginza-WAKO_2012.JPG"
     }
   ]
 }

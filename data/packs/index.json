@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T21:38:29.466Z",
+  "generated": "2026-12-24T08:52:54.693Z",
   "packs": [
     {
       "id": "marki-samochodow",
@@ -87,7 +87,7 @@
       "group": "Kuchnia",
       "icon": "🍵",
       "prompt": "Jaka to herbata?",
-      "count": 21
+      "count": 19
     },
     {
       "id": "koktajle",
@@ -95,7 +95,7 @@
       "group": "Kuchnia",
       "icon": "🍹",
       "prompt": "Jaki to koktajl?",
-      "count": 46
+      "count": 45
     },
     {
       "id": "miesa",
@@ -127,7 +127,7 @@
       "group": "Kuchnia",
       "icon": "🦐",
       "prompt": "Jaki to owoc morza?",
-      "count": 22
+      "count": 20
     },
     {
       "id": "pierogi",
@@ -135,7 +135,7 @@
       "group": "Kuchnia",
       "icon": "🥟",
       "prompt": "Jaki to rodzaj pierogów?",
-      "count": 33
+      "count": 30
     },
     {
       "id": "piwo",
@@ -151,7 +151,7 @@
       "group": "Kuchnia",
       "icon": "🥨",
       "prompt": "Jaka to przekąska?",
-      "count": 50
+      "count": 46
     },
     {
       "id": "przyprawy",
@@ -167,7 +167,7 @@
       "group": "Kuchnia",
       "icon": "🍬",
       "prompt": "Jaki to słodycz?",
-      "count": 55
+      "count": 49
     },
     {
       "id": "warzywa",
@@ -311,7 +311,7 @@
       "group": "Historia",
       "icon": "🗿",
       "prompt": "Jaki to pomnik?",
-      "count": 10
+      "count": 9
     },
     {
       "id": "prezydenci-usa",
@@ -415,7 +415,7 @@
       "group": "Marki",
       "icon": "🥤",
       "prompt": "Jaka to marka napoju?",
-      "count": 30
+      "count": 24
     },
     {
       "id": "marki-odziezowe",
@@ -439,7 +439,7 @@
       "group": "Zabawa",
       "icon": "🎲",
       "prompt": "Jaka to gra planszowa?",
-      "count": 28
+      "count": 25
     },
     {
       "id": "zabawki",
@@ -455,7 +455,7 @@
       "group": "Inne",
       "icon": "⌚",
       "prompt": "Jaki to zegarek?",
-      "count": 23
+      "count": 15
     },
     {
       "id": "aplikacje-internetowe",
@@ -490,5 +490,5 @@
       "count": 30
     }
   ],
-  "total": 4056
+  "total": 4020
 }
