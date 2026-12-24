@@ -47,18 +47,6 @@
       "img": "https://upload.wikimedia.org/wikipedia/commons/f/f3/GraphiteUSGOV.jpg"
     },
     {
-      "a": "Złoto",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Gold-crystals.jpg"
-    },
-    {
-      "a": "Srebro",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/5/55/Silver_crystal.jpg"
-    },
-    {
-      "a": "Miedź",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/f/f0/NatCopper.jpg"
-    },
-    {
       "a": "Malachit",
       "img": "https://upload.wikimedia.org/wikipedia/commons/2/28/Malachite_kongo.JPG"
     },
@@ -121,10 +109,6 @@
     {
       "a": "Turmalin",
       "img": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Rough_%28bi-color%29_Watermelon_Tourmaline.jpg"
-    },
-    {
-      "a": "Beryl",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Beryl09.jpg"
     }
   ]
 }
