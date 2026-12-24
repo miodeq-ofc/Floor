@@ -7,10 +7,6 @@
   "source": "Kategoria:Piwo",
   "items": [
     {
-      "a": "Wilkom",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/8/80/Heisig_Welcoming_cup_from_Leszno.jpg"
-    },
-    {
       "a": "Piwo rżnięte",
       "img": "https://upload.wikimedia.org/wikipedia/commons/4/41/Piwo_rzezane-smocze.jpg"
     },
@@ -107,10 +103,6 @@
       "img": "https://upload.wikimedia.org/wikipedia/commons/4/40/Le%C5%BCajsk_Pszeniczne_%282011%29.JPG"
     },
     {
-      "a": "Browar Pinta",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/3/36/Atak_chmielu.jpg"
-    },
-    {
       "a": "Piwo kozicowe",
       "img": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Piwo_kozicowe_4.jpg"
     },
@@ -135,10 +127,6 @@
       "img": "https://upload.wikimedia.org/wikipedia/commons/8/83/Strong.Szlachetny.Gatunek.JPG"
     },
     {
-      "a": "Lwiwśka pywowarnia",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/3/30/%D0%9B%D1%8C%D0%B2%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B8%D0%B2%D0%B7%D0%B0%D0%B2%D0%BE%D0%B4_3.jpg"
-    },
-    {
       "a": "Sagres",
       "img": "https://upload.wikimedia.org/wikipedia/commons/3/34/Sagres_beer.jpg"
     },
@@ -153,10 +141,6 @@
     {
       "a": "Chimay",
       "img": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Chimays.jpg"
-    },
-    {
-      "a": "Browar Ciechan",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/2/26/Ciech6_DSC0483.JPG"
     },
     {
       "a": "Heineken",

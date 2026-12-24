@@ -19,20 +19,12 @@
       "img": "https://upload.wikimedia.org/wikipedia/commons/f/f6/MilleCollines.jpg"
     },
     {
-      "a": "Hótel Borg",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Teikning_af_H%C3%B3tel_Borg_1930.png"
-    },
-    {
       "a": "Hotel Tryp Gran Sol",
       "img": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Alicante_-_Tryp_Alicante_Gran_Sol_Hotel_01.jpg"
     },
     {
       "a": "Hotel Borgafjäll",
       "img": "https://upload.wikimedia.org/wikipedia/commons/3/30/Hotell_Borgafj%C3%A4ll.jpg"
-    },
-    {
-      "a": "Hotel Georges w Wilnie",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Vilnius.Gedimino_prospektas.jpg"
     },
     {
       "a": "Hilton Molino Stucky Venice",
@@ -45,10 +37,6 @@
     {
       "a": "Taj Mahal Palace",
       "img": "https://upload.wikimedia.org/wikipedia/commons/7/72/The_TajMahal_Palace_Hotel.jpg"
-    },
-    {
-      "a": "Mjøstårnet",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/2/27/Narsot%C3%A5rnet_IV.jpg"
     },
     {
       "a": "Hotel Moskwa w Belgradzie",
@@ -85,10 +73,6 @@
     {
       "a": "Hotel Savoy",
       "img": "https://upload.wikimedia.org/wikipedia/commons/b/b1/H%C3%B4tel_Savoy_The_Strand_Londres_-_edited.jpg"
-    },
-    {
-      "a": "Hotele Premiere Classe",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/5/54/Tulip2DSC_1031.jpg"
     },
     {
       "a": "Hotel Plaza",
@@ -129,14 +113,6 @@
     {
       "a": "Hotel Aquarius SPA",
       "img": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Hotel_AQUARIUS_SPA%2A%2A%2A%2A%2A_w_Ko%C5%82obrzegu.jpg"
-    },
-    {
-      "a": "Renaissance Hotels",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/RenaissanceHotelsNew.svg/1920px-RenaissanceHotelsNew.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-    },
-    {
-      "a": "Moxy Hotels",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Moxy_Hotels_logo.svg/1920px-Moxy_Hotels_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     }
   ]
 }

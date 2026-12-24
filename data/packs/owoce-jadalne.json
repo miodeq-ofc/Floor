@@ -27,20 +27,12 @@
       "img": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Raspberries_%28Rubus_idaeus%29.jpg"
     },
     {
-      "a": "Borówka",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/1/15/Blueberries.jpg"
-    },
-    {
       "a": "Gruszka",
       "img": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Pears.jpg"
     },
     {
       "a": "Śliwka",
       "img": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Plums_African_Rose_-_whole%2C_halved_and_slice.jpg"
-    },
-    {
-      "a": "Brzoskwinia",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/9/92/Illustration_Prunus_persica_clean_no_descr.jpg"
     },
     {
       "a": "Winogrono",
@@ -67,10 +59,6 @@
       "img": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Persea_americana_fruit_2.JPG"
     },
     {
-      "a": "Granat",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Pomegranate_Juice_%282019%29.jpg"
-    },
-    {
       "a": "Kiwi",
       "img": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Actinidia_fruits.jpg"
     },
@@ -83,10 +71,6 @@
       "img": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Cherry_season_%2848216568227%29.jpg"
     },
     {
-      "a": "Wiśnia",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Prunus_cerasus_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-113.jpg"
-    },
-    {
       "a": "Agrest",
       "img": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Stachelbeeren.jpg"
     },
@@ -95,28 +79,12 @@
       "img": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Ribes_rubrum_1.jpg"
     },
     {
-      "a": "Żurawina",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Cranberry_bog.jpg"
-    },
-    {
-      "a": "Figa",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Ficus_carica_L%2C_1771.jpg"
-    },
-    {
       "a": "Daktyl",
       "img": "https://upload.wikimedia.org/wikipedia/commons/4/45/Dates005.jpg"
     },
     {
-      "a": "Kokos",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/3/32/Cocos_nucifera_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-187.jpg"
-    },
-    {
       "a": "Liczi",
       "img": "https://upload.wikimedia.org/wikipedia/commons/4/46/Litchi_chinensis_fruits.JPG"
-    },
-    {
-      "a": "Papaja",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/8/84/Carica_papaya_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-029.jpg"
     },
     {
       "a": "Goji",
@@ -143,17 +111,8 @@
       "img": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Pitahaya-oliv.jpg"
     },
     {
-      "a": "Gujawa",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/0/07/Psidium_guajava_Blanco1.172-cropped.jpg"
-    },
-    {
       "a": "Truskawka",
       "img": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Fragaria_%C3%97ananassa_TK_2021-05-16_1.jpg",
-      "q": "Jaki to owoc?"
-    },
-    {
-      "a": "Poziomka",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Fragaria_vesca_Sturm21.jpg",
       "q": "Jaki to owoc?"
     },
     {
@@ -167,38 +126,8 @@
       "q": "Jaki to owoc?"
     },
     {
-      "a": "Jeżyna",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/0/09/Rubus_saxatilis_Sturm15.jpg",
-      "q": "Jaki to owoc?"
-    },
-    {
       "a": "Aronia",
       "img": "https://upload.wikimedia.org/wikipedia/commons/a/a4/800px-Aronia_melanocarpa.jpg?utm_source=pl.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "q": "Jaki to owoc?"
-    },
-    {
-      "a": "Borówka brusznica",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Vaccinium_vitis-idaea_L..jpg",
-      "q": "Jaki to owoc?"
-    },
-    {
-      "a": "Porzeczka czerwona",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Ribes_spicatum1_2006-07-18.JPG",
-      "q": "Jaki to owoc?"
-    },
-    {
-      "a": "Porzeczka czarna",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/5/56/281_Ribes_nigrum.jpg",
-      "q": "Jaki to owoc?"
-    },
-    {
-      "a": "Feijoa",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Acca_sellowiana_tree.jpg",
-      "q": "Jaki to owoc?"
-    },
-    {
-      "a": "Kaki",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/6/63/Diospyros_lotus_01.jpg",
       "q": "Jaki to owoc?"
     },
     {
@@ -252,36 +181,6 @@
       "q": "Jaki to owoc?"
     },
     {
-      "a": "Dereń jadalny",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/9/93/Cornus_mas_Sturm40.jpg",
-      "q": "Jaki to owoc?"
-    },
-    {
-      "a": "Morwa",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/2/22/Morus_nigra_Sturm04039.jpg",
-      "q": "Jaki to owoc?"
-    },
-    {
-      "a": "Pigwa",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/7/75/Illustration_Cydonia_oblonga0_-_clean.jpg",
-      "q": "Jaki to owoc?"
-    },
-    {
-      "a": "Orzech włoski",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Juglans_regia_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-081.jpg",
-      "q": "Jaki to owoc?"
-    },
-    {
-      "a": "Orzech brazylijski",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Castanheira_1.jpg",
-      "q": "Jaki to owoc?"
-    },
-    {
-      "a": "Kasztan jadalny",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Castanea_sativa_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-173.jpg",
-      "q": "Jaki to owoc?"
-    },
-    {
       "a": "Rodzynki",
       "img": "https://upload.wikimedia.org/wikipedia/commons/9/9a/2023_Rodzynki_%281%29.jpg",
       "q": "Jaki to owoc?"
@@ -289,26 +188,6 @@
     {
       "a": "Marakuja",
       "img": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Passiflora_edulis_f._edulis_Sims.jpg",
-      "q": "Jaki to owoc?"
-    },
-    {
-      "a": "Czarny bez",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/2/27/Sambucus_nigra_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-127.jpg",
-      "q": "Jaki to owoc?"
-    },
-    {
-      "a": "Malina właściwa",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/7/79/Rubus_idaeus_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-124.jpg",
-      "q": "Jaki to owoc?"
-    },
-    {
-      "a": "Borówka czarna",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/5/5c/203_Vaccinum_myrtillus_L.jpg",
-      "q": "Jaki to owoc?"
-    },
-    {
-      "a": "Jabłoń dzika",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Pyrus_malus_%E2%80%94_Flora_Batava_%E2%80%94_Volume_v15.jpg",
       "q": "Jaki to owoc?"
     },
     {
@@ -344,16 +223,6 @@
     {
       "a": "Cytron",
       "img": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Chinesische_Zedrat_Zitrone.jpg",
-      "q": "Jaki to owoc?"
-    },
-    {
-      "a": "Mirabelka",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Mirabellenbaumhoch.jpg",
-      "q": "Jaki to owoc?"
-    },
-    {
-      "a": "Renkloda",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/7/75/Plum_blossoms.jpg",
       "q": "Jaki to owoc?"
     },
     {

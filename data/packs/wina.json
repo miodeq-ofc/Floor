@@ -15,18 +15,6 @@
       "img": "https://upload.wikimedia.org/wikipedia/commons/8/87/Refreshing_palm_wine.jpg"
     },
     {
-      "a": "Wino z żyta",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Secale_cereale.jpg"
-    },
-    {
-      "a": "Wino mszalne",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/3/36/US_Navy_100912-M-2275H-196_A_command_chaplain_holds_church_services_aboard_USS_Kearsarge.jpg"
-    },
-    {
-      "a": "Kōshū",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Katsunuma_vineyard_02.jpg"
-    },
-    {
       "a": "Wino białe",
       "img": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Preparing_a_wine_tasting_flight_at_a_tasting_bar.jpg"
     },
@@ -79,10 +67,6 @@
       "img": "https://upload.wikimedia.org/wikipedia/commons/5/54/2023_Hennessy_V.S._Cognac.jpg"
     },
     {
-      "a": "Wina polskie",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Winnica_DwieGranice_BaczalGorny.JPG"
-    },
-    {
       "a": "Wino owocowe",
       "img": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Obstweine_aus_der_Region_Grosspolen%2C_Jaslo_2013%2C_Fruit_wines.JPG"
     },
@@ -91,48 +75,16 @@
       "img": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Glass_of_lambrusco_%2819545132502%29.jpg"
     },
     {
-      "a": "Vinho verde",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Vinhas.jpg"
-    },
-    {
-      "a": "Winogrono",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Raisin_noir_%C3%A0_jus_blanc.png"
-    },
-    {
       "a": "Riesling",
       "img": "https://upload.wikimedia.org/wikipedia/commons/4/40/Rieslingtrauben.jpg"
-    },
-    {
-      "a": "Madera",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Cabo_Girao%2C_Madeira.jpg"
-    },
-    {
-      "a": "Eucharystia",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Juan_de_Juanes_002.jpg"
-    },
-    {
-      "a": "Chianti",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Sottozone_chianti.jpg"
     },
     {
       "a": "Tokaj",
       "img": "https://upload.wikimedia.org/wikipedia/commons/a/aa/A_glass_of_Tokaji.jpg"
     },
     {
-      "a": "Dionizos",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/6/64/Dionysos_Mosaic.jpg"
-    },
-    {
       "a": "Wino czerwone",
       "img": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Red_Wine_Glass.jpg"
-    },
-    {
-      "a": "Sommelier",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/7/78/Sommelier_F.I.S.A.R..jpg"
-    },
-    {
-      "a": "Winnica",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Aerial_View_-_Landschaft_Markgr%C3%A4flerland1.jpg"
     },
     {
       "a": "Wino lodowe",
@@ -141,10 +93,6 @@
     {
       "a": "Grüner Veltliner",
       "img": "https://upload.wikimedia.org/wikipedia/commons/8/88/Gruener_Veltliner_Weinsberg_20060909.jpg"
-    },
-    {
-      "a": "Wina portugalskie",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/c/c2/View_over_Rio_Douro_at_Porto.jpg"
     },
     {
       "a": "Cirò",
@@ -161,10 +109,6 @@
     {
       "a": "Pinot noir",
       "img": "https://upload.wikimedia.org/wikipedia/commons/0/0c/OV-pinot-noir.jpg"
-    },
-    {
-      "a": "Langwedocja-Roussillon",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Frontignan_vue_generale_vignes.JPG"
     }
   ]
 }

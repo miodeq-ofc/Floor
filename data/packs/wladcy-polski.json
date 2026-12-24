@@ -43,10 +43,6 @@
       "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Kazimierz_I_Odnowiciel_%28274971%29.jpg/1920px-Kazimierz_I_Odnowiciel_%28274971%29.jpg?utm_source=pl.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
-      "a": "Król Polski",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Crown_jewels_Poland_8.JPG/1920px-Crown_jewels_Poland_8.JPG?utm_source=pl.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-    },
-    {
       "a": "Konrad I mazowiecki",
       "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Konrad_I_mazowiecki_%28275073%29.jpg/1920px-Konrad_I_mazowiecki_%28275073%29.jpg?utm_source=pl.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
@@ -207,56 +203,24 @@
       "img": "https://upload.wikimedia.org/wikipedia/commons/8/80/Portret_Micha%C5%82a_Korybuta_Wi%C5%9Bniowieckiego.jpg"
     },
     {
-      "a": "Korona Chrobrego",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Fa%C5%82owski1.jpg"
-    },
-    {
       "a": "Siemomysł",
       "img": "https://upload.wikimedia.org/wikipedia/commons/9/93/Chronica_Polonorum%2C_Zemomislaus.jpg"
-    },
-    {
-      "a": "Ludwika Maria Gonzaga",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/6/60/Egmont_Ludwika_Maria_Gonzaga.jpg"
     },
     {
       "a": "Popiel I",
       "img": "https://upload.wikimedia.org/wikipedia/commons/8/89/Popelus_Primus.PNG"
     },
     {
-      "a": "Barbara Radziwiłłówna",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Cranach_the_Younger_Barbara_Radziwi%C5%82%C5%82.jpg"
-    },
-    {
-      "a": "Elżbieta Rakuszanka",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Marceli_Krajewski_-_El%C5%BCbieta_Rakuszanka.jpg"
-    },
-    {
-      "a": "Eleonora Habsburżanka",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Eleonora_Wi%C5%9Bniowiecka.jpg"
-    },
-    {
       "a": "Leszko II",
       "img": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Leszko_II_%28118501866%29.jpg"
-    },
-    {
-      "a": "Katarzyna Habsburżanka",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Cranach_the_Younger_Catherine_of_Austria.jpg"
     },
     {
       "a": "Zbigniew",
       "img": "https://upload.wikimedia.org/wikipedia/commons/4/43/Zbigniew_%28112832610%29.jpg"
     },
     {
-      "a": "Koronacja na króla Polski",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Krak%C3%B3w_Coronation_of_Casimir_I_the_Restorer.jpg"
-    },
-    {
       "a": "Leszko III",
       "img": "https://upload.wikimedia.org/wikipedia/commons/2/2f/LestekTri1581.JPG"
-    },
-    {
-      "a": "Cecylia Renata Habsburżanka",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Danckers_de_Rij_Lady_with_a_fan.jpg"
     },
     {
       "a": "Siemowit",
@@ -265,10 +229,6 @@
     {
       "a": "Popiel",
       "img": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Popiel2.jpg"
-    },
-    {
-      "a": "Bona Sforza",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/3/35/Cranach_the_Younger_Bona_Sforza.jpg"
     }
   ]
 }

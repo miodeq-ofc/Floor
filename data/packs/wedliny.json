@@ -79,10 +79,6 @@
       "img": "https://upload.wikimedia.org/wikipedia/commons/8/80/Schinken-roh.jpg"
     },
     {
-      "a": "Jerky",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/6/65/Beef_jerky.jpg"
-    },
-    {
       "a": "Jambon persillé",
       "img": "https://upload.wikimedia.org/wikipedia/commons/3/38/Jambon_persill%C3%A9.JPG"
     },
@@ -103,11 +99,11 @@
       "img": "https://upload.wikimedia.org/wikipedia/commons/6/6b/2019-01-31_Guanciale_al_Pepe_ca_800g.JPG"
     },
     {
-      "a": "Polish Ham",
+      "a": "Szynka polska",
       "img": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Polish_ham_A_23.jpg"
     },
     {
-      "a": "’Nduja",
+      "a": "Nduja",
       "img": "https://upload.wikimedia.org/wikipedia/commons/d/df/Nduja_mit_Brot.jpg"
     },
     {

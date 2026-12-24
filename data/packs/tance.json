@@ -7,7 +7,7 @@
   "source": "Kategoria:Tańce",
   "items": [
     {
-      "a": "Natja",
+      "a": "Bharatanatyam",
       "img": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Bharatanatyam_12a.jpg"
     },
     {
@@ -17,10 +17,6 @@
     {
       "a": "Charleston",
       "img": "https://upload.wikimedia.org/wikipedia/commons/4/41/Baker_Charleston.jpg"
-    },
-    {
-      "a": "Kadryl",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/2/20/La_Tr%C3%A9nis_1805.jpg"
     },
     {
       "a": "Mazur",
@@ -35,10 +31,6 @@
       "img": "https://upload.wikimedia.org/wikipedia/commons/5/50/Breakdance_vienna.jpg"
     },
     {
-      "a": "Malagueña",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/a/a2/La_malague%C3%B1a_by_Julio_Romero_de_Torres.jpg"
-    },
-    {
       "a": "Sardana",
       "img": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Sardanes.jpg"
     },
@@ -47,36 +39,12 @@
       "img": "https://upload.wikimedia.org/wikipedia/commons/e/e0/HoraIsraeliDance.jpg"
     },
     {
-      "a": "Lansjer",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/3/3e/KINDERBALLET_DANST_DE_%22QUADRILLE_LANCIERS%22-PGM4011567.webm"
-    },
-    {
       "a": "Shimmy",
       "img": "https://upload.wikimedia.org/wikipedia/commons/8/8c/ImmodestyBlaizeMEW2007Shimmy.jpg"
     },
     {
-      "a": "Boogie-woogie",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/0/04/Boogie1.ogv"
-    },
-    {
-      "a": "Flamenco",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Manuel_Cabral_Aguado.jpg"
-    },
-    {
-      "a": "Maxixe",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/0/00/Vernon_and_Irene_Castle_dance_Maxixe_in_two_sketches_by_Marguerite_Martyn_1914.jpg"
-    },
-    {
-      "a": "Redowa",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/8/8b/The_original_Redowa_waltz_%28NYPL_b19606977-5096616%29.jpg"
-    },
-    {
       "a": "Joged",
       "img": "https://upload.wikimedia.org/wikipedia/commons/8/80/Tarian_Joged_Pingitan.jpg"
-    },
-    {
-      "a": "Cake-walk",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/0/09/EliGreensCakeWalk.jpg"
     },
     {
       "a": "Bhangra",
@@ -103,20 +71,8 @@
       "img": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Grinding_Dance.png"
     },
     {
-      "a": "Item number",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/7/74/MadhuriDixit.jpg"
-    },
-    {
-      "a": "Walc",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Waltz1816_72.jpg"
-    },
-    {
       "a": "Twist",
       "img": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Bundesarchiv_Bild_183-C0517-0010-005%2C_Berlin%2C_Deutschlandtreffen%2C_tanzende_Jugendliche.jpg"
-    },
-    {
-      "a": "Walc wiedeński",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/8/87/Wilhelm_Gause_Hofball_in_Wien.jpg"
     },
     {
       "a": "Walc angielski",
@@ -143,14 +99,6 @@
       "img": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Tango_ballroom_standard.png"
     },
     {
-      "a": "Taniec śmierci",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Danse_macabre_by_Michael_Wolgemut.png"
-    },
-    {
-      "a": "Oberek",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/c/cc/J%C3%B3zef_Che%C5%82mo%C5%84ski_-_Oberek_%281878%29.jpg"
-    },
-    {
       "a": "Polka",
       "img": "https://upload.wikimedia.org/wikipedia/commons/9/94/Polka_1848.jpg"
     },
@@ -161,10 +109,6 @@
     {
       "a": "Tańce kaszubskie",
       "img": "https://upload.wikimedia.org/wikipedia/commons/e/ee/WdzydzeKiszewskie-skansen1.jpg"
-    },
-    {
-      "a": "Tańce słowiańskie",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Slavonic_Dances024.jpg"
     },
     {
       "a": "Kujawiak",
@@ -195,16 +139,8 @@
       "img": "https://upload.wikimedia.org/wikipedia/commons/0/03/Zesp%C3%B3%C5%82_Pie%C5%9Bni_i_Ta%C5%84ca_Zawiercie_ta%C5%84czy_krakowiaka.jpg"
     },
     {
-      "a": "Klasyczne tańce indyjskie",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Bharata_Natyam_Performance_DS.jpg"
-    },
-    {
       "a": "Kozak",
       "img": "https://upload.wikimedia.org/wikipedia/commons/5/55/Kozak_Taniec_crop.jpg"
-    },
-    {
-      "a": "Austriackie tańce ludowe",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Hans_Thoma_-_Kinderreigen_%281872%29.jpg"
     },
     {
       "a": "Samba",
@@ -272,11 +208,6 @@
     {
       "a": "Taniec irlandzki",
       "img": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Trinity_Academy_of_Irish_Dance.jpg",
-      "q": "Jaki to taniec?"
-    },
-    {
-      "a": "Fandango",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Fandango-chasselat.jpg",
       "q": "Jaki to taniec?"
     }
   ]

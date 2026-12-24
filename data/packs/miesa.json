@@ -23,10 +23,6 @@
       "img": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Pork_loin_with_apricots.jpg"
     },
     {
-      "a": "Szynka",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/f/ff/NCI_clove_ham.jpg"
-    },
-    {
       "a": "Golonka",
       "img": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Schwein-Eisbein.png"
     },
@@ -41,10 +37,6 @@
     {
       "a": "Wołowina",
       "img": "https://upload.wikimedia.org/wikipedia/commons/6/60/Standing-rib-roast.jpg"
-    },
-    {
-      "a": "Cielęcina",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Calves.JPG"
     },
     {
       "a": "Baranina",
@@ -67,28 +59,12 @@
       "img": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Filet_d%27%C3%A9meu.jpg"
     },
     {
-      "a": "Kiełbasa",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Kielbasa2.jpg"
-    },
-    {
       "a": "Kabanos",
       "img": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Kabanos.jpg"
     },
     {
-      "a": "Kaszanka",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Krupnioki...jpg"
-    },
-    {
-      "a": "Salceson",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/a/a0/2021_Salceson.jpg"
-    },
-    {
       "a": "Mortadela",
       "img": "https://upload.wikimedia.org/wikipedia/commons/b/be/Mortadella.jpg"
-    },
-    {
-      "a": "Chorizo",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/5/58/Chorizo_from_Barcelona.jpg"
     },
     {
       "a": "Carpaccio",
@@ -97,30 +73,6 @@
     {
       "a": "Konina",
       "img": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Chevalierie.jpg"
-    },
-    {
-      "a": "Baleron",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/2/21/Baleron.JPG"
-    },
-    {
-      "a": "Metka",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/f/ff/%2820260531%29_Rindsmettwurst_02.jpg"
-    },
-    {
-      "a": "Kuter",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/2/23/Kuter1.jpg"
-    },
-    {
-      "a": "Pemikan",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Pemmican.jpg"
-    },
-    {
-      "a": "Ozór",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/3/30/Calf%27s_Head_and_Ox_Tongue_by_Gustave_Caillebotte.jpg"
-    },
-    {
-      "a": "Bydgoskie Zakłady Mięsne",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/2/23/Bydgoskie_Zak%C5%82ady_Mi%C4%99sne_a.jpg"
     }
   ]
 }

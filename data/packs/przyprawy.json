@@ -11,22 +11,6 @@
       "img": "https://upload.wikimedia.org/wikipedia/commons/0/09/Sa-indian-gud.jpg"
     },
     {
-      "a": "Cukier buraczany",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Kristalsuiker.jpg"
-    },
-    {
-      "a": "Przyprawa",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Kruiden_in_Egyptische_bazaar_Emin%C3%B6n%C3%BC_Istanbul.JPG"
-    },
-    {
-      "a": "Cukier",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Sugar_Brown.jpg"
-    },
-    {
-      "a": "Cukier spożywczy",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Sucre_blanc_cassonade_complet_rapadura.jpg"
-    },
-    {
       "a": "Cynamon",
       "img": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Canelle_Cinnamomum_burmanni_Luc_Viatour.jpg"
     },
@@ -35,16 +19,8 @@
       "img": "https://upload.wikimedia.org/wikipedia/commons/0/07/Vanillezucker.jpg"
     },
     {
-      "a": "Bakalie",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Dry_fruit.jpg"
-    },
-    {
       "a": "Asafetyda",
       "img": "https://upload.wikimedia.org/wikipedia/commons/5/50/Asafoetida2.jpg"
-    },
-    {
-      "a": "Curry",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/2/21/Chicken_curry.jpg"
     },
     {
       "a": "Goździki",
@@ -63,20 +39,12 @@
       "img": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Thai-Ingwer.JPG"
     },
     {
-      "a": "Grenadyna",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Grenadine.jpg"
-    },
-    {
       "a": "Cukier puder",
       "img": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Powdered_Sugar_-_Macro.jpg"
     },
     {
       "a": "Czubryca",
       "img": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Bonenkruid-spice.jpg"
-    },
-    {
-      "a": "Mirakulina",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Miraculin.png"
     },
     {
       "a": "Muscovado",
@@ -89,10 +57,6 @@
     {
       "a": "Annato",
       "img": "https://upload.wikimedia.org/wikipedia/commons/6/67/Bixa_orellana_seeds.jpg"
-    },
-    {
-      "a": "Cukier palmowy",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Toddy_tapper.jpg"
     },
     {
       "a": "Cukier cynamonowy",
@@ -171,16 +135,8 @@
       "img": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Mizuame_001.jpg"
     },
     {
-      "a": "Koncentrat zupy",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/a/a2/%22Madre_e_hija%22_%28sopa_turca%29.jpg"
-    },
-    {
       "a": "Kyopoolu",
       "img": "https://upload.wikimedia.org/wikipedia/commons/1/14/AubergineCaviar.jpg"
-    },
-    {
-      "a": "Erős Pista",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Eros_Pista_termekfoto.png"
     },
     {
       "a": "Sól kuchenna",
@@ -203,24 +159,12 @@
       "img": "https://upload.wikimedia.org/wikipedia/commons/4/4d/AllspiceSeeds.jpg"
     },
     {
-      "a": "Pieprz",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Piper_nigrum_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-107.jpg"
-    },
-    {
       "a": "Sambal oelek",
       "img": "https://upload.wikimedia.org/wikipedia/commons/2/2f/GT_Sambal_Oelek_Corona.jpg"
     },
     {
       "a": "Sos sojowy",
       "img": "https://upload.wikimedia.org/wikipedia/commons/6/63/Soy_sauce_2.jpg"
-    },
-    {
-      "a": "Wawrzyn",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Laurus_nobilis_g2.jpg"
-    },
-    {
-      "a": "Naruto",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/2/24/Misora-men2222222.jpg"
     },
     {
       "a": "Szczypiorek",
@@ -243,20 +187,12 @@
       "img": "https://upload.wikimedia.org/wikipedia/commons/7/77/Bangka_Pepper.jpg"
     },
     {
-      "a": "Olejek kardamonowy",
+      "a": "Kardamon",
       "img": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Elettaria_cardamomum_Capsules_and_seeds.jpg"
     },
     {
       "a": "Woda różana",
       "img": "https://upload.wikimedia.org/wikipedia/commons/0/0f/G%C3%BClsuyu.jpg"
-    },
-    {
-      "a": "Syrop z agawy",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/9/96/Agave_tequilana_2.jpg"
-    },
-    {
-      "a": "Sambal",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/6/66/Sambal_lampung.JPG"
     },
     {
       "a": "Pieprz czerwony",
@@ -265,10 +201,6 @@
     {
       "a": "Pieprz syczuański",
       "img": "https://upload.wikimedia.org/wikipedia/commons/0/06/Poivre_fond_blanc.jpg"
-    },
-    {
-      "a": "Papeda",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/5/50/Citrus_hystrix_dsc07772.jpg"
     },
     {
       "a": "Pasta krewetkowa",
@@ -283,20 +215,12 @@
       "img": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Sugar_from_corn_LCCN2016822131.jpg"
     },
     {
-      "a": "Shaoxing",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/c/c5/ShaoxingwinefromXianHengInn.jpg"
-    },
-    {
       "a": "Szafran",
       "img": "https://upload.wikimedia.org/wikipedia/commons/3/30/Crocus_sativus1.jpg"
     },
     {
       "a": "Sos sojowo-grzybowy",
       "img": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Soy-mushroom_sauce_from_China.JPG"
-    },
-    {
-      "a": "Zha cai",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/b/b9/TwoHeadsZhacai.jpg"
     },
     {
       "a": "Sanshō",
