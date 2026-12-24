@@ -19,10 +19,6 @@
       "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/LEGO_logo.svg/1920px-LEGO_logo.svg.png?utm_source=pl.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
-      "a": "ASUS",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/ASUSTeK_Computer_headquarters_20150711.jpg/1920px-ASUSTeK_Computer_headquarters_20150711.jpg?utm_source=pl.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-    },
-    {
       "a": "H&M",
       "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/H%26M-Logo.svg/1920px-H%26M-Logo.svg.png?utm_source=pl.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
@@ -47,24 +43,12 @@
       "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Atari_Official_2012_Logo.svg/1920px-Atari_Official_2012_Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
-      "a": "Taco Bell",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Tacobellsunnyvale.jpg?utm_source=pl.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
-    },
-    {
       "a": "SM Entertainment",
       "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/SM_Entertainment_Logo.svg/1920px-SM_Entertainment_Logo.svg.png?utm_source=pl.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
-      "a": "Tabasco",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Villahermosa_La_Venta_Park.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
-    },
-    {
       "a": "Mountain Dew",
       "img": "https://upload.wikimedia.org/wikipedia/commons/7/70/Mountain_Dew_logo_%28international%29.png?utm_source=pl.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
-    },
-    {
-      "a": "Nivea",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/NIVEA_Polska.JPG/1920px-NIVEA_Polska.JPG?utm_source=pl.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
       "a": "Kit Kat",
@@ -73,10 +57,6 @@
     {
       "a": "Whataburger",
       "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Whataburger_logo.svg/1920px-Whataburger_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-    },
-    {
-      "a": "Pringles",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/8/89/Pringles_chips.JPG?utm_source=pl.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
     },
     {
       "a": "Ray-Ban",
@@ -107,7 +87,7 @@
       "img": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Lucky-strike-login-page-logo-v2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
     },
     {
-      "a": "T-Mobile",
+      "a": "Deutsche Telekom",
       "img": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Deutsche_Telekom_2022.svg"
     },
     {
@@ -155,7 +135,7 @@
       "img": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Energizer_holdings_inc_logo.svg"
     },
     {
-      "a": "vaseline",
+      "a": "Vaseline",
       "img": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Vaseline_new_logo.png"
     },
     {
