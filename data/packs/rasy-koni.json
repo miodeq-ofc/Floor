@@ -7,10 +7,6 @@
   "source": "Kategoria:Rasy koni",
   "items": [
     {
-      "a": "Rasy konia",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/5/51/Brockhaus_and_Efron_Encyclopedic_Dictionary_b35_045-0.jpg"
-    },
-    {
       "a": "Haflinger",
       "img": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Haflinger_Fohlen_01.jpg"
     },
@@ -37,10 +33,6 @@
     {
       "a": "Tinker",
       "img": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Irish_Tinker_horse_2.JPG"
-    },
-    {
-      "a": "Koń trakeński",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/6/62/Trakehner_draw.JPG"
     },
     {
       "a": "Döle Gudbrandsdal",
@@ -211,10 +203,6 @@
       "img": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Jarmark_%E2%80%93_ko%C5%84_-_Sok%C3%B3%C5%82ka_-_000723s_%28cropped%29.jpg"
     },
     {
-      "a": "Albino",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Jument_de_race_creme.jpg"
-    },
-    {
       "a": "Marwari",
       "img": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Marwari_Filly_at_the_Kentucky_Horse_park_%287998150435%29.jpg"
     },
@@ -247,10 +235,6 @@
       "img": "https://upload.wikimedia.org/wikipedia/commons/8/80/Two_year_old_budjonny_stallions_in_russia.jpg"
     },
     {
-      "a": "Kłusak orłowski",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Orlovtraber.gif"
-    },
-    {
       "a": "Criollo",
       "img": "https://upload.wikimedia.org/wikipedia/commons/5/57/Cavalo_crioulo_240606_REFON.jpg"
     },
@@ -261,14 +245,6 @@
     {
       "a": "Koń aztecki",
       "img": "https://upload.wikimedia.org/wikipedia/commons/f/fa/AztecaHorse.jpg"
-    },
-    {
-      "a": "Groninger",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Groningen.jpg"
-    },
-    {
-      "a": "Kuc",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/2/23/Konik_090705.JPG"
     },
     {
       "a": "Kuc szetlandzki",
@@ -329,10 +305,6 @@
     {
       "a": "Mangalarga Marchador",
       "img": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Mangalarga_Marchador.jpg"
-    },
-    {
-      "a": "Ciężki saksoński koń gorącokrwisty",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/7/77/TvN%2C_Oldenburger.JPG"
     },
     {
       "a": "Kłusak amerykański",

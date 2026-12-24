@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T09:14:59.553Z",
+  "generated": "2026-12-24T09:18:41.828Z",
   "packs": [
     {
       "id": "marki-samochodow",
@@ -71,7 +71,7 @@
       "group": "Kuchnia",
       "icon": "🍄",
       "prompt": "Jaki to grzyb?",
-      "count": 148
+      "count": 146
     },
     {
       "id": "grzyby-trujace",
@@ -79,7 +79,7 @@
       "group": "Kuchnia",
       "icon": "☠️",
       "prompt": "Jaki to grzyb?",
-      "count": 138
+      "count": 136
     },
     {
       "id": "herbaty",
@@ -127,7 +127,7 @@
       "group": "Kuchnia",
       "icon": "🦐",
       "prompt": "Jaki to owoc morza?",
-      "count": 20
+      "count": 18
     },
     {
       "id": "pierogi",
@@ -175,7 +175,7 @@
       "group": "Kuchnia",
       "icon": "🥕",
       "prompt": "Jaka to roślina warzywna?",
-      "count": 135
+      "count": 96
     },
     {
       "id": "wina",
@@ -239,7 +239,7 @@
       "group": "Przyroda",
       "icon": "🐎",
       "prompt": "Jaka to rasa konia?",
-      "count": 89
+      "count": 82
     },
     {
       "id": "rasy-kotow",
@@ -255,7 +255,7 @@
       "group": "Przyroda",
       "icon": "🐕",
       "prompt": "Jaka to rasa psa?",
-      "count": 150
+      "count": 149
     },
     {
       "id": "miasta",
@@ -431,7 +431,7 @@
       "group": "Marki",
       "icon": "🛒",
       "prompt": "Jaka to sieć sklepów?",
-      "count": 84
+      "count": 82
     },
     {
       "id": "gry-planszowe",
@@ -490,5 +490,5 @@
       "count": 29
     }
   ],
-  "total": 3815
+  "total": 3760
 }

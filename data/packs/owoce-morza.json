@@ -47,10 +47,6 @@
       "img": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Nephrops_norvegicus.jpg"
     },
     {
-      "a": "Homar amerykański",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Homarus_americanus.png"
-    },
-    {
       "a": "Homar europejski",
       "img": "https://upload.wikimedia.org/wikipedia/commons/0/0b/KreeftbijDenOsse.jpg"
     },
@@ -81,10 +77,6 @@
     {
       "a": "Krewetka pistoletowa",
       "img": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Gobie_and_Shrimp.JPG"
-    },
-    {
-      "a": "Ośmiornica zwyczajna",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/6/62/Octopusvulgaris.jpg"
     }
   ]
 }

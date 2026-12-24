@@ -23,20 +23,12 @@
       "img": "https://upload.wikimedia.org/wikipedia/commons/4/45/Suppengr%C3%BCn-2.jpg"
     },
     {
-      "a": "Ciecierzyca pospolita",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/d/df/Cicer_arietinum_Taub129.png"
-    },
-    {
       "a": "Cebula zwyczajna",
       "img": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Onions.jpg"
     },
     {
       "a": "Brokuł",
       "img": "https://upload.wikimedia.org/wikipedia/commons/0/03/Broccoli_and_cross_section_edit.jpg"
-    },
-    {
-      "a": "Czosnek pospolity",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/3/39/Allium_sativum_Woodwill_1793.jpg"
     },
     {
       "a": "Arbuz zwyczajny",
@@ -49,14 +41,6 @@
     {
       "a": "Cykoria sałatowa",
       "img": "https://upload.wikimedia.org/wikipedia/commons/e/e5/RadicchioTrevisoprecoce.jpg"
-    },
-    {
-      "a": "Dynia olbrzymia",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Cucurbita_maxima_Blanco2.320.png"
-    },
-    {
-      "a": "Czosnek niedźwiedzi",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/0/0d/387_Allium_ursinum.jpg"
     },
     {
       "a": "Dynia makaronowa",
@@ -87,14 +71,6 @@
       "img": "https://upload.wikimedia.org/wikipedia/commons/1/12/Allium_fistulosum_2.JPG"
     },
     {
-      "a": "Czosnek wonny",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Allium_ramosum_Czosnek_rozkrzewiony_2020-08-07_04.jpg"
-    },
-    {
-      "a": "Fasola wielokwiatowa",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Illustration_Phaseolus_coccineus0_clean.jpg"
-    },
-    {
       "a": "Botwina",
       "img": "https://upload.wikimedia.org/wikipedia/commons/2/29/Beta_vulgaris.JPG"
     },
@@ -113,10 +89,6 @@
     {
       "a": "Fasola ostrolistna",
       "img": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Phaseolusacutifolius.jpg"
-    },
-    {
-      "a": "Fasola półksiężycowata",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/5/50/Phaseolus_lunatus_Blanco2.369.png"
     },
     {
       "a": "Fasola złota",
@@ -167,14 +139,6 @@
       "img": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Tuinboon_bladrandkever.jpg"
     },
     {
-      "a": "Marchew zwyczajna",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Daucus_Carota.jpg"
-    },
-    {
-      "a": "Pasternak zwyczajny",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Pastinake-2.jpg"
-    },
-    {
       "a": "Jarmuż",
       "img": "https://upload.wikimedia.org/wikipedia/commons/2/20/Boerenkool.jpg"
     },
@@ -199,10 +163,6 @@
       "img": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Tigobrasiko.jpg"
     },
     {
-      "a": "Kapusta rzepak",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/5/57/Brassica_napus_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-169.jpg"
-    },
-    {
       "a": "Kapusta warzywna brukselska",
       "img": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Rosenkohl.jpg"
     },
@@ -217,14 +177,6 @@
     {
       "a": "Papryka roczna",
       "img": "https://upload.wikimedia.org/wikipedia/commons/9/90/Paprika%2C_Hungary.jpg"
-    },
-    {
-      "a": "Papryka",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Paprikagew%C3%BCrz_20090502_001.JPG"
-    },
-    {
-      "a": "Maniok jadalny",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Manihot_esculenta_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-090.jpg"
     },
     {
       "a": "Ogórek melon",
@@ -247,16 +199,8 @@
       "img": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Kluse_-_Physalis_philadelphica_-_Tomatillo_19_ies.jpg"
     },
     {
-      "a": "Kolokazja jadalna",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/4/40/Colocasia_esculenta_CBM.png"
-    },
-    {
       "a": "Marchew uprawna",
       "img": "https://upload.wikimedia.org/wikipedia/commons/4/47/Carrots_of_many_colors_cutout.jpg"
-    },
-    {
-      "a": "Kapusta właściwa",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/0/02/Illustration_sinapis_arvensis.jpg"
     },
     {
       "a": "Ogórecznik",
@@ -267,28 +211,12 @@
       "img": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Horngurke_-_Kiwano_-_Cucumis_metuliferus_im_Garten%2C_flach_03_ies.jpg"
     },
     {
-      "a": "Naga Jolokia",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/3/35/Naga_Jolokia_Peppers.jpg"
-    },
-    {
       "a": "Gurdlina ogórkowata",
       "img": "https://upload.wikimedia.org/wikipedia/commons/d/d9/%E0%B4%AA%E0%B4%9F%E0%B4%B5%E0%B4%B2%E0%B4%99%E0%B5%8D%E0%B4%99.JPG"
     },
     {
-      "a": "Groch zwyczajny",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Illustration_Pisum_sativum0_clean.jpg"
-    },
-    {
-      "a": "Ogórek siewny",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/3/31/114_Cucumis_sativus_L.jpg"
-    },
-    {
       "a": "Kabaczek",
       "img": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Courgette_Cucurbita_pepo.jpg"
-    },
-    {
-      "a": "Kozibród porolistny",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/2/2a/549_Tragopogon_porrifolius.jpg"
     },
     {
       "a": "Papryka jagodowa",
@@ -297,10 +225,6 @@
     {
       "a": "Kolczoch jadalny",
       "img": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Sechium_edule_plantation_Salazie_dsc03252.jpg"
-    },
-    {
-      "a": "Gorczycznik wiosenny",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Barbarea_verna_2017-05-05_9591.jpg"
     },
     {
       "a": "Kapusta właściwa chińska",
@@ -315,20 +239,8 @@
       "img": "https://upload.wikimedia.org/wikipedia/commons/1/14/Sea-Kale_-_geograph.org.uk_-_814303.jpg"
     },
     {
-      "a": "Lasimorpha senegalensis",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Lasimorpha_senegalensis_CBM.png"
-    },
-    {
       "a": "Marchew czarna",
       "img": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Betasweet.png"
-    },
-    {
-      "a": "Olluco",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/2/21/Ullucus_tuberosus.jpg"
-    },
-    {
-      "a": "Nikla indyjska",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/5/59/Cajanus_cajan_Blanco1.167.png"
     },
     {
       "a": "Kiełki",
@@ -343,20 +255,12 @@
       "img": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Korean_soup-Miyeokguk-01.jpg"
     },
     {
-      "a": "Marek kucmerka",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Illustration_Sium_sisarum0_cleaned.jpg"
-    },
-    {
       "a": "Papryka peperoni",
       "img": "https://upload.wikimedia.org/wikipedia/commons/0/03/Capsicum_-Chili_-_Peperoncino_-_Il_Viagra_Calabrese_-_Calabria_-_Italy_-_July_17th_2013_-_01.jpg"
     },
     {
       "a": "Mikrolistki",
       "img": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Mikrolistki_-_broku%C5%82_i_rzodkiewka_na_tacach_plastikowych.jpg"
-    },
-    {
-      "a": "Lilia pensylwańska",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Lilium_pensylvanicum.jpg"
     },
     {
       "a": "Słonecznik bulwiasty",
@@ -367,18 +271,6 @@
       "img": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Aubergine.jpg"
     },
     {
-      "a": "Selery zwyczajne",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Illustration_Apium_graveolens0.jpg"
-    },
-    {
-      "a": "Pietruszka zwyczajna",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Petroselinum_crispum_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-103.jpg"
-    },
-    {
-      "a": "Wyka bób",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Illustration_Vicia_faba1.jpg"
-    },
-    {
       "a": "Pomidor zwyczajny",
       "img": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Tomato_scanned.jpg"
     },
@@ -387,20 +279,8 @@
       "img": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Allium_porrum_porrum_HabitusInflorescences_BotGardBln0906.JPG"
     },
     {
-      "a": "Wężymord czarny korzeń",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Scorzonera_hispanica_001.JPG"
-    },
-    {
-      "a": "Ziemniak",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/a/a3/234_Solanum_tuberosum_L.jpg"
-    },
-    {
       "a": "Soja warzywna",
       "img": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Glycine_max_plant1_Carol_Rose_%2810220578213%29_%28cropped%29.jpg"
-    },
-    {
-      "a": "Soczewica jadalna",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Prof._Dr._Thom%C3%A9%27s_Flora_von_Deutschland%2C_%C3%96sterreich_und_der_Schweiz%2C_in_Wort_und_Bild%2C_f%C3%BCr_Schule_und_Haus%3B_mit_..._Tafeln_..._von_Walter_M%C3%BCller_%28Pl._450%29_%287982430575%29a.png"
     },
     {
       "a": "Seler naciowy",
@@ -413,10 +293,6 @@
     {
       "a": "Rzodkiew japońska",
       "img": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Daikon.Japan.jpg"
-    },
-    {
-      "a": "Roszpunka warzywna",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/6/62/Illustration_Valerianella_locusta0.jpg"
     },
     {
       "a": "Rabarbar ogrodowy",
@@ -435,14 +311,6 @@
       "img": "https://upload.wikimedia.org/wikipedia/commons/9/99/Lactuca_sativa_var._crispa_Salad_Bowl_.jpg"
     },
     {
-      "a": "Szczaw zwyczajny",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Rumex_acetosa_%28Billeder_af_nordens_flora_1917ff.%2C_v2_359%2C_BHL-39907%29_clean%2C_no-description.jpg"
-    },
-    {
-      "a": "Sałata siewna",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Lactuca_sativa_var._capitata_%27Kr%C3%B3lowa_Majowych%27_kz01.jpg"
-    },
-    {
       "a": "Patison",
       "img": "https://upload.wikimedia.org/wikipedia/commons/a/ad/USDA_petit_pan_squash.jpg"
     },
@@ -451,20 +319,8 @@
       "img": "https://upload.wikimedia.org/wikipedia/commons/1/17/Tetragonia_tetragonioides_plant2_-_Flickr_-_Macleay_Grass_Man.jpg"
     },
     {
-      "a": "Portulaka pospolita",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/0/08/Illustration_Portulaca_oleracea0_cleaned.jpg"
-    },
-    {
-      "a": "Rukiew wodna",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/f/fe/198_Radicula_nasturtium_aquaticum.jpg"
-    },
-    {
       "a": "Pieprzyca siewna",
       "img": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Lepidium_sativum_kz02.jpg"
-    },
-    {
-      "a": "Szczypiorek",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/2/22/Allium_schoenoprasum_a1.jpg"
     },
     {
       "a": "Rzodkiewka",
@@ -477,14 +333,6 @@
     {
       "a": "Przepękla indochińska",
       "img": "https://upload.wikimedia.org/wikipedia/commons/2/2e/G%E1%BA%A5c.jpg"
-    },
-    {
-      "a": "Szparag lekarski",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Illustration_Asparagus_officinalis0_clean.jpg"
-    },
-    {
-      "a": "Szpinak warzywny",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/7/76/Illustration_Spinacia_oleracea1.jpg"
     },
     {
       "a": "Przepękla ogórkowata",
@@ -513,10 +361,6 @@
     {
       "a": "Piżmian jadalny",
       "img": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Abelmoschus_esculentus_FruitandFlower.jpg"
-    },
-    {
-      "a": "Sicana odorifera",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Sicana_odorifera_E_Andre_1890.jpg"
     },
     {
       "a": "Szczawik bulwiasty",
