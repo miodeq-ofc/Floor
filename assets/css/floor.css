@@ -427,8 +427,9 @@ button.floor-tile:hover { border-color: rgba(255, 255, 255, 0.4); transform: tra
 .duel-question-img[hidden], .duel-image[hidden] { display: none; }
 .duel-question-img.blurred, .duel-image.blurred {
   /* Rozmycie ma ukryć nazwę i logo, ale zostawić kształt butelki, kolor
-     piwa i etykietę. Przy 22px nie dało się rozpoznać nawet znanej marki. */
-  filter: blur(6px) saturate(0.86) brightness(0.96);
+     piwa i etykietę. Przy 22px nie dało się rozpoznać znanej marki,
+     a przy 6px na dużym ekranie wciąż dało się przeczytać nazwę. */
+  filter: blur(12px) saturate(0.86) brightness(0.96);
   transform: scale(1.02);
 }
 .duel-question-wrap.logo { background: #f3f5fa; border-color: rgba(255, 255, 255, 0.4); }
