@@ -4,107 +4,59 @@
   "group": "Kuchnia",
   "icon": "🥤",
   "prompt": "Jaki to napój?",
-  "source": "Kategoria:Napoje bezalkoholowe",
+  "source": "Wikimedia Commons (ręcznie wybrane zdjęcia)",
   "items": [
     {
       "a": "Kwas chlebowy",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Szklanka_kwasu_chlebowego.jpg"
+      "img": "https://upload.wikimedia.org/wikipedia/commons/3/30/Kvass_from_Armenia.jpg"
     },
     {
-      "a": "Orszada",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Orgeatsyrup.jpg"
+      "a": "Sok pomarańczowy",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/6/67/Orange_juice_1_edit1.jpg"
+    },
+    {
+      "a": "Sok jabłkowy",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Apfelsaft.jpg"
+    },
+    {
+      "a": "Sok pomidorowy",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Basil_pesto_spaghetti_and_tomato_juice.jpg"
     },
     {
       "a": "Czekolada pitna",
       "img": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Kakao_mit_Sahne_281104.jpg"
     },
     {
+      "a": "Mleko czekoladowe",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/2/23/Chocolate_milk.JPG"
+    },
+    {
       "a": "Latte macchiato",
       "img": "https://upload.wikimedia.org/wikipedia/commons/6/61/Latte_macchiato_with_coffee_beans.jpg"
-    },
-    {
-      "a": "Aguas frescas",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/5/5b/ManekiNeko_horchata_jar.jpg"
-    },
-    {
-      "a": "Napój sojowy",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/0/04/Soymilk_can_and_glass_2.jpg"
-    },
-    {
-      "a": "Ajran",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Fresh_ayran.jpg"
-    },
-    {
-      "a": "Boza",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Buza_bialystok.jpg"
-    },
-    {
-      "a": "Atole",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/0/00/Atole.jpg"
-    },
-    {
-      "a": "Mleko migdałowe",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Raw_almond_milk.jpg"
-    },
-    {
-      "a": "Horchata de chufa",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/7/79/Horchata_con_fartons.jpg"
-    },
-    {
-      "a": "Kwas miodowy",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/a/aa/2015%2C_Fair_Smaki_Regionow%2C_Poznan_%28kwas_miodowy%29.JPG"
-    },
-    {
-      "a": "Caffè latte",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Glass_of_Coffee_Latte_with_Pastry_%281%29.jpg"
-    },
-    {
-      "a": "Kompot z suszu",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Kompot_z_suszonych_sliwek.JPG"
-    },
-    {
-      "a": "Jallab",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/3/34/Jallab.jpg"
-    },
-    {
-      "a": "Cold brew",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/f/ff/ColdBrewCoffeein_Cans.png"
-    },
-    {
-      "a": "Mleko owsiane",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Oat_milk_glass_and_bottles.jpg"
     },
     {
       "a": "Kawa mrożona",
       "img": "https://upload.wikimedia.org/wikipedia/commons/8/81/Eiskaffee_mit_Sahne.jpg"
     },
     {
-      "a": "Rooibos",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/4/45/Rooibos.jpg"
-    },
-    {
-      "a": "Salep",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/8/83/Sahlep.jpg"
-    },
-    {
       "a": "Shake",
       "img": "https://upload.wikimedia.org/wikipedia/commons/7/72/Strawberry_milkshake.jpg"
     },
     {
-      "a": "Viili",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Viili.jpg"
+      "a": "Smoothie",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/9/93/Glass_of_strawberry_smoothie_(6828826294).jpg"
     },
     {
-      "a": "Tejate",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/4/41/Tejate_drink.JPG"
+      "a": "Kompot z suszu",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Kompot_z_suszonych_sliwek.JPG"
     },
     {
-      "a": "Socată",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Socat%C4%83_sticl%C4%83.jpg"
+      "a": "Mleko owsiane",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/8/82/Oatmilk_1.jpg"
     },
     {
-      "a": "Skiwasser",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/3/39/Skiwasser_mit_Zitrone_%283%29.JPG"
+      "a": "Woda kokosowa",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Coconut_Drink%2C_Ubud%2C_Bali%2C_20220822_1345_0126.jpg"
     }
   ]
 }
