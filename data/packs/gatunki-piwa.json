@@ -1,0 +1,46 @@
+{
+  "id": "gatunki-piwa",
+  "name": "Gatunki piwa",
+  "group": "Kuchnia",
+  "icon": "🍺",
+  "prompt": "Jaki to gatunek piwa?",
+  "source": "Wikimedia Commons (kolaże po 6 zdjęć)",
+  "items": [
+    {
+      "a": "Pilsner",
+      "img": "assets/packs/gatunki-piwa/pilsner.jpg"
+    },
+    {
+      "a": "Piwo pszeniczne",
+      "img": "assets/packs/gatunki-piwa/pszeniczne.jpg"
+    },
+    {
+      "a": "Piwo miodowe",
+      "img": "assets/packs/gatunki-piwa/miodowe.jpg"
+    },
+    {
+      "a": "Stout",
+      "img": "assets/packs/gatunki-piwa/stout.jpg"
+    },
+    {
+      "a": "Porter",
+      "img": "assets/packs/gatunki-piwa/porter.jpg"
+    },
+    {
+      "a": "IPA",
+      "img": "assets/packs/gatunki-piwa/ipa.jpg"
+    },
+    {
+      "a": "Piwo bezalkoholowe",
+      "img": "assets/packs/gatunki-piwa/bezalkoholowe.jpg"
+    },
+    {
+      "a": "Radler",
+      "img": "assets/packs/gatunki-piwa/radler.jpg"
+    },
+    {
+      "a": "Koźlak",
+      "img": "assets/packs/gatunki-piwa/kozlak.jpg"
+    }
+  ]
+}

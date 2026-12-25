@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T09:21:41.031Z",
+  "generated": "2026-12-25T16:23:01.269Z",
   "packs": [
     {
       "id": "marki-samochodow",
@@ -102,8 +102,8 @@
       "name": "Mięsa i wędliny",
       "group": "Kuchnia",
       "icon": "🥩",
-      "prompt": "Jaki to rodzaj mięsa lub wędliny?",
-      "count": 17
+      "prompt": "Jaki to rodzaj mięsa?",
+      "count": 13
     },
     {
       "id": "napoje-bezalkoholowe",
@@ -111,7 +111,7 @@
       "group": "Kuchnia",
       "icon": "🥤",
       "prompt": "Jaki to napój?",
-      "count": 32
+      "count": 25
     },
     {
       "id": "owoce-jadalne",
@@ -142,8 +142,16 @@
       "name": "Piwo",
       "group": "Kuchnia",
       "icon": "🍺",
-      "prompt": "Jaka to marka lub gatunek piwa?",
-      "count": 43
+      "prompt": "Jaka to marka piwa?",
+      "count": 27
+    },
+    {
+      "id": "gatunki-piwa",
+      "name": "Gatunki piwa",
+      "group": "Kuchnia",
+      "icon": "🍺",
+      "prompt": "Jaki to gatunek piwa?",
+      "count": 9
     },
     {
       "id": "przekaski",
@@ -490,5 +498,5 @@
       "count": 29
     }
   ],
-  "total": 3715
+  "total": 3697
 }

@@ -43,7 +43,7 @@ const sources = [
   wiki('Kuchnia', '🥤', 'napoje-bezalkoholowe', 'Napoje bezalkoholowe', 'Jaki to napój?', K('Napoje bezalkoholowe')),
   wiki('Kuchnia', '🍵', 'herbaty', 'Herbaty', 'Jaka to herbata?', K('Herbaty')),
   wiki('Kuchnia', '🍷', 'wina', 'Wina', 'Jakie to wino?', K('Wina')),
-  wiki('Kuchnia', '🍺', 'piwo', 'Piwo', 'Jaka to marka lub gatunek piwa?', K('Piwo')),
+  wiki('Kuchnia', '🍺', 'piwo', 'Piwo', 'Jaka to marka piwa?', K('Piwo')),
   wiki('Kuchnia', '🦐', 'owoce-morza', 'Owoce morza', 'Jaki to owoc morza?', K('Owoce morza')),
   wiki('Kuchnia', '🥓', 'wedliny', 'Wędliny', 'Jaka to wędlina?', K('Wędliny')),
   wiki('Kuchnia', '🥩', 'miesa', 'Mięsa', 'Jaki to mięso?', K('Mięsa')),

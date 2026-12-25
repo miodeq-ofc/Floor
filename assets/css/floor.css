@@ -426,10 +426,10 @@ button.floor-tile:hover { border-color: rgba(255, 255, 255, 0.4); transform: tra
 .duel-text[hidden], .duel-question-text[hidden] { display: none; }
 .duel-question-img[hidden], .duel-image[hidden] { display: none; }
 .duel-question-img.blurred, .duel-image.blurred {
-  /* Logotypy mają nazwę w środku. Delikatny blur nadal ją zdradzał, więc
-     rozmycie jest teraz naprawdę mocne — bez czytelnych liter. */
-  filter: blur(22px) saturate(0.5) brightness(0.9);
-  transform: scale(1.04);
+  /* Rozmycie ma ukryć nazwę i logo, ale zostawić kształt butelki, kolor
+     piwa i etykietę. Przy 22px nie dało się rozpoznać nawet znanej marki. */
+  filter: blur(6px) saturate(0.86) brightness(0.96);
+  transform: scale(1.02);
 }
 .duel-question-wrap.logo { background: #f3f5fa; border-color: rgba(255, 255, 255, 0.4); }
 .duel-question-wrap.logo .duel-question-img { width: auto; height: auto; max-width: 82%; max-height: 82%; object-fit: contain; padding: 8px; }

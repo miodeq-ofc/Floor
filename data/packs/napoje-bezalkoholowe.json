@@ -39,24 +39,8 @@
       "img": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Buza_bialystok.jpg"
     },
     {
-      "a": "Nestea",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Nestea_bottle.jpg"
-    },
-    {
-      "a": "Nesquik",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Bottles_of_Nesquik.JPG"
-    },
-    {
       "a": "Atole",
       "img": "https://upload.wikimedia.org/wikipedia/commons/0/00/Atole.jpg"
-    },
-    {
-      "a": "Inka",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Opakowanie_po_kawie_Inka_-_wczesne_lata_70-te_XX_wieku.JPG"
-    },
-    {
-      "a": "Frugo",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/6/68/Frugo_Czarne.jpg"
     },
     {
       "a": "Mleko migdałowe",
@@ -79,16 +63,8 @@
       "img": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Kompot_z_suszonych_sliwek.JPG"
     },
     {
-      "a": "Kinnie",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Malta_-_St._Paul%27s_Bay_-_Kinnie_02_ies.jpg"
-    },
-    {
       "a": "Jallab",
       "img": "https://upload.wikimedia.org/wikipedia/commons/3/34/Jallab.jpg"
-    },
-    {
-      "a": "Bajkał",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/1/1f/%D0%9D%D0%B0%D0%BF%D0%B8%D1%82%D0%BE%D0%BA_%D0%91%D0%B0%D0%B9%D0%BA%D0%B0%D0%BB.jpg"
     },
     {
       "a": "Cold brew",
@@ -129,10 +105,6 @@
     {
       "a": "Skiwasser",
       "img": "https://upload.wikimedia.org/wikipedia/commons/3/39/Skiwasser_mit_Zitrone_%283%29.JPG"
-    },
-    {
-      "a": "Wostok",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Wostok.jpg"
     }
   ]
 }

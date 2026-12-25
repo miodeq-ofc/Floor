@@ -3,7 +3,7 @@
   "name": "Mięsa i wędliny",
   "group": "Kuchnia",
   "icon": "🥩",
-  "prompt": "Jaki to rodzaj mięsa lub wędliny?",
+  "prompt": "Jaki to rodzaj mięsa?",
   "source": "Wikipedia (kuratorowana lista)",
   "items": [
     {
@@ -53,22 +53,6 @@
     {
       "a": "Mięso mielone",
       "img": "https://upload.wikimedia.org/wikipedia/commons/5/55/%D0%A4%D0%B0%D1%80%D1%88.jpg"
-    },
-    {
-      "a": "Filet",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Filet_d%27%C3%A9meu.jpg"
-    },
-    {
-      "a": "Kabanos",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Kabanos.jpg"
-    },
-    {
-      "a": "Mortadela",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/b/be/Mortadella.jpg"
-    },
-    {
-      "a": "Carpaccio",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Carpaccio_with_cheese_in_Warsaw.jpg"
     },
     {
       "a": "Konina",
