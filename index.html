@@ -12,6 +12,7 @@
     <link rel="stylesheet" href="assets/css/style.css" />
     <link rel="stylesheet" href="assets/css/extra.css" />
     <link rel="stylesheet" href="assets/css/floor.css" />
+    <link rel="stylesheet" href="assets/css/floor-timer.css" />
   </head>
   <body class="lobby">
     <header class="topbar">
@@ -82,6 +83,55 @@
           <div><b>Zwycięstwo</b><p>Gra trwa do momentu, gdy jeden gracz kontroluje całą planszę.</p></div>
         </div>
       </section>
+
+      <section class="flt-section" id="timer" aria-labelledby="flt-title">
+        <div class="flt-head">
+          <div class="eyebrow">Wersja planszowa</div>
+          <h2 id="flt-title">The Floor Timer</h2>
+          <p>
+            Postaw telefon na środku stołu. Każdy gracz ma 45 sekund. Kliknij swoją połowę, żeby zacząć,
+            i kliknij ją ponownie, żeby oddać turę przeciwnikowi. Bez pytań — tylko zegary.
+            Górna połowa jest obrócona, żeby gracz naprzeciwko czytał swój czas.
+          </p>
+        </div>
+
+        <div class="flt-timer" id="flt-timer" role="group" aria-label="Zegar The Floor">
+          <div class="flt-half flt-top flt-start" data-side="top" role="button" tabindex="0">
+            <h3 class="flt-role" data-role>Wyzywający</h3>
+            <div class="flt-digits" data-digits>45</div>
+            <span class="flt-hint" data-hint>Kliknij, aby zacząć</span>
+          </div>
+
+          <div class="flt-bar" role="toolbar" aria-label="Sterowanie zegarem">
+            <button class="flt-icon" id="flt-sound" type="button" aria-label="Wyłącz dźwięk" aria-pressed="true" title="Dźwięk">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/></svg>
+            </button>
+            <button class="flt-icon" id="flt-pause" type="button" aria-label="Pauza" title="Pauza">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>
+            </button>
+            <button class="flt-icon" id="flt-reset" type="button" aria-label="Reset" title="Reset">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 6.3"/><path d="M20 4v7h-7"/></svg>
+            </button>
+            <button class="flt-icon" id="flt-full" type="button" aria-label="Pełny ekran" title="Pełny ekran">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>
+            </button>
+          </div>
+
+          <div class="flt-half flt-bottom flt-start" data-side="bottom" role="button" tabindex="0">
+            <h3 class="flt-role" data-role>Obrońca</h3>
+            <div class="flt-digits" data-digits>45</div>
+            <span class="flt-hint" data-hint>Kliknij, aby zacząć</span>
+          </div>
+
+          <div class="flt-overlay" id="flt-overlay" hidden>
+            <div class="flt-modal" role="dialog" aria-modal="true" aria-labelledby="flt-modal-title">
+              <h4 id="flt-modal-title">Pauza</h4>
+              <p id="flt-modal-text"></p>
+              <div class="flt-modal-actions" id="flt-modal-actions"></div>
+            </div>
+          </div>
+        </div>
+      </section>
     </div>
 
     <footer class="footer">
@@ -117,5 +167,6 @@
         window.location.href = 'host.html';
       });
     </script>
+    <script type="module" src="assets/js/mobile-timer.js"></script>
   </body>
 </html>
