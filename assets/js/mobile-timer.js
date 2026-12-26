@@ -1,13 +1,16 @@
 // The Floor Timer — samodzielny zegar do wersji planszowej.
 // Bez pytań i bez kategorii: dwie połowy po 45 s. Klikasz swoją
 // połowę, żeby zacząć, i klikasz ją ponownie, żeby oddać turę.
+// Dźwięki (klik, zegar, muzyka) są z oryginalnej strony The Floor Timer.
 
 const DURATION = 45_000;
 const SOUND_KEY = 'floor:timer-sound';
+const MUSIC_KEY = 'floor:timer-music';
 const ICON_PAUSE =
   '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>';
 const ICON_PLAY =
   '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 5l12 7-12 7z"/></svg>';
+const audioUrl = (file) => new URL('../audio/floor-timer/' + file, import.meta.url).href;
 const root = document.getElementById('flt-timer');
 
 if (root) init();
@@ -24,6 +27,7 @@ function init() {
   const pauseBtn = root.querySelector('#flt-pause');
   const resetBtn = root.querySelector('#flt-reset');
   const soundBtn = root.querySelector('#flt-sound');
+  const musicBtn = root.querySelector('#flt-music');
   const fullBtn = root.querySelector('#flt-full');
 
   let leftMs = { top: DURATION, bottom: DURATION };
@@ -35,9 +39,11 @@ function init() {
   let timerId = 0;
   let deadline = 0;
   let shown = DURATION / 1000;
-  let soundOn = true;
+  let soundOn = true; // klik i dźwięk końca czasu
+  let musicOn = true; // muzyka w tle
   try {
     soundOn = localStorage.getItem(SOUND_KEY) !== 'off';
+    musicOn = localStorage.getItem(MUSIC_KEY) !== 'off';
   } catch {}
 
   const other = (side) => (side === 'top' ? 'bottom' : 'top');
@@ -47,54 +53,43 @@ function init() {
     return side === challenger ? 'Wyzywający' : 'Obrońca';
   };
 
-  /* ---------------- dźwięk (Web Audio, bez plików) ---------------- */
-  let audioCtx = null;
-  function unlockAudio() {
-    if (!soundOn) return null;
+  /* ---------------- dźwięki z oryginalnej strony ---------------- */
+  const clickAudio = new Audio(audioUrl('click.mp3'));
+  clickAudio.preload = 'auto';
+  clickAudio.volume = 1;
+
+  const clockAudio = new Audio(audioUrl('clock.mp3'));
+  clockAudio.preload = 'auto';
+  clockAudio.volume = 0.9;
+
+  const musicAudio = new Audio(audioUrl('music.mp3'));
+  musicAudio.preload = 'auto';
+  musicAudio.loop = true;
+  musicAudio.volume = 0.5;
+
+  function playClick() {
+    if (!soundOn) return;
     try {
-      if (!audioCtx) {
-        const Ctx = window.AudioContext || window.webkitAudioContext;
-        if (!Ctx) return null;
-        audioCtx = new Ctx();
-      }
-      if (audioCtx.state === 'suspended') audioCtx.resume().catch(() => {});
-      return audioCtx;
-    } catch {
-      return null;
-    }
-  }
-  function tone(freq, duration, { type = 'square', gain = 0.04, when = 0 } = {}) {
-    const c = unlockAudio();
-    if (!c) return;
-    try {
-      const start = c.currentTime + when;
-      const osc = c.createOscillator();
-      const vol = c.createGain();
-      osc.type = type;
-      osc.frequency.setValueAtTime(freq, start);
-      vol.gain.setValueAtTime(0.0001, start);
-      vol.gain.linearRampToValueAtTime(gain, start + 0.008);
-      vol.gain.exponentialRampToValueAtTime(0.0001, start + duration);
-      osc.connect(vol);
-      vol.connect(c.destination);
-      osc.start(start);
-      osc.stop(start + duration + 0.03);
+      clickAudio.currentTime = 0;
+      clickAudio.play().catch(() => {});
     } catch {}
   }
-  function blip() {
+  function playClock() {
     if (!soundOn) return;
-    tone(880, 0.05, { gain: 0.05 });
+    try {
+      clockAudio.currentTime = 0;
+      clockAudio.play().catch(() => {});
+    } catch {}
   }
-  function tickSound(urgent) {
-    if (!soundOn) return;
-    tone(urgent ? 1300 : 980, 0.03, { gain: urgent ? 0.035 : 0.022 });
+  function startMusic() {
+    if (!musicOn) return;
+    musicAudio.play().catch(() => {});
   }
-  function alarm() {
-    if (!soundOn) return;
-    [0, 0.24, 0.48].forEach((when, i) => {
-      tone(i === 2 ? 520 : 780, 0.2, { gain: 0.06, when });
-      tone(i === 2 ? 260 : 390, 0.2, { type: 'sawtooth', gain: 0.03, when });
-    });
+  function stopMusic() {
+    musicAudio.pause();
+  }
+  function isRunning() {
+    return Boolean(active) && !paused && !over;
   }
 
   /* ---------------- wyświetlanie ---------------- */
@@ -130,20 +125,19 @@ function init() {
   }
   function resumeClock() {
     stopClock();
-    if (!active || over || paused) return;
+    if (!isRunning()) return;
     deadline = performance.now() + leftMs[active];
     shown = secs(active);
     timerId = setInterval(onFrame, 100);
   }
   function onFrame() {
-    if (!active || paused || over) return;
+    if (!isRunning()) return;
     const remain = Math.max(0, deadline - performance.now());
     leftMs[active] = remain;
     const s = Math.ceil(remain / 1000);
     if (s !== shown) {
       shown = s;
       paint();
-      if (s > 0 && s <= 5) tickSound(s <= 3);
     }
     if (remain <= 0) endGame();
   }
@@ -151,7 +145,8 @@ function init() {
   function startTurn(side) {
     active = side;
     paint();
-    blip();
+    playClick();
+    startMusic();
     resumeClock();
   }
 
@@ -161,7 +156,6 @@ function init() {
       return;
     }
     if (paused) return;
-    unlockAudio();
     if (!active) {
       challenger = side;
       startTurn(side);
@@ -186,7 +180,8 @@ function init() {
     winner = active ? other(active) : winner;
     active = null;
     paint();
-    alarm();
+    stopMusic();
+    playClock();
     openOverModal();
   }
 
@@ -198,6 +193,7 @@ function init() {
     paused = true;
     shown = secs(active);
     paint();
+    stopMusic();
     openPauseModal();
   }
 
@@ -207,7 +203,7 @@ function init() {
     active = side;
     closeModal();
     paint();
-    unlockAudio();
+    startMusic();
     resumeClock();
   }
 
@@ -222,6 +218,12 @@ function init() {
     over = false;
     paused = false;
     shown = DURATION / 1000;
+    stopMusic();
+    try {
+      musicAudio.currentTime = 0;
+      clockAudio.pause();
+      clockAudio.currentTime = 0;
+    } catch {}
     closeModal();
     paint();
   }
@@ -278,8 +280,29 @@ function init() {
     try {
       localStorage.setItem(SOUND_KEY, soundOn ? 'on' : 'off');
     } catch {}
+    if (!soundOn) {
+      try {
+        clockAudio.pause();
+        clockAudio.currentTime = 0;
+      } catch {}
+    }
     paintSound();
-    if (soundOn) blip();
+    if (soundOn) playClick();
+  });
+
+  function paintMusic() {
+    musicBtn.classList.toggle('off', !musicOn);
+    musicBtn.setAttribute('aria-pressed', String(musicOn));
+    musicBtn.setAttribute('aria-label', musicOn ? 'Wyłącz muzykę' : 'Włącz muzykę');
+  }
+  musicBtn.addEventListener('click', () => {
+    musicOn = !musicOn;
+    try {
+      localStorage.setItem(MUSIC_KEY, musicOn ? 'on' : 'off');
+    } catch {}
+    paintMusic();
+    if (!musicOn) stopMusic();
+    else if (isRunning()) startMusic();
   });
 
   function isExpanded() {
@@ -339,5 +362,6 @@ function init() {
   });
 
   paintSound();
+  paintMusic();
   paint();
 }
